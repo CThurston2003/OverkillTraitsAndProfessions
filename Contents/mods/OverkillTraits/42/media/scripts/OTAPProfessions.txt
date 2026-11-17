@@ -1,0 +1,11 @@
+module OTAP {
+    character_profession_definition otap:software_developer{
+        CharacterProfession = otap:software_developer,
+        UIName = Software Developer,
+        Cost = 5,
+        UIDescription = Lived life as a Software Developer,
+        XPBoosts = Electricity=1,
+        GrantedTraits = base:dextrous,
+        GrantedRecipes= ,
+    }
+}

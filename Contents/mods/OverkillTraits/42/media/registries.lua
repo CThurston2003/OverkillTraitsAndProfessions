@@ -10,6 +10,6 @@ OTAP.CharacterTrait = {
 
 -- Character Professions
 
--- OTAP.CharacterProfession = {
-
--- }
+OTAP.CharacterProfession = {
+    SoftwareDeveloper = CharacterProfession.register("otap:software_developer"),
+}
