@@ -8,4 +8,13 @@ module OTAP {
         GrantedTraits = base:dextrous,
         GrantedRecipes= ,
     }
+    character_profession_definition otap:software_engineer{
+        CharacterProfession = otap:software_engineer,
+        UIName = Software Engineer,
+        Cost = 3,
+        UIDescription = Lived life as a Software Developer,
+        XPBoosts = Electricity=2,
+        GrantedTraits = base:dextrous;base:inventive,
+        GrantedRecipes= ,
+    }
 }
