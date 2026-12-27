@@ -9,6 +9,7 @@ OTAP.CharacterTrait = {
     Swap_Dextrous = CharacterTrait.register("otap:swap_dextrous"),
     Swap_Inventive = CharacterTrait.register("otap:swap_inventive"),
     Swap_Wakeful = CharacterTrait.register("otap:swap_wakeful"),
+    Swap_FastReader = CharacterTrait.register("otap:swap_fastreader"),
 }
 
 -- Character Professions
