@@ -16,4 +16,5 @@ OTAP.CharacterProfession = {
     SoftwareDeveloper = CharacterProfession.register("otap:software_developer"),
     SoftwareEngineer = CharacterProfession.register("otap:software_engineer"),
     SeamStress = CharacterProfession.register("otap:seamstress"),
+    Wrestler = CharacterProfession.register("otap:wrestler"),
 }
