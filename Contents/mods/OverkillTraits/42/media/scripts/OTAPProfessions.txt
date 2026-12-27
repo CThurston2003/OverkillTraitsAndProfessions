@@ -1,4 +1,13 @@
 module OTAP {
+    character_profession_definition otap:college_student{
+        CharacterProfession = otap:college_student,
+        UIName = College Student,
+        Cost = 3,
+        UIDescription = You were working on getting your degree when the apocalypse hit,
+        XPBoosts = ,
+        GrantedTraits = otap:swap_wakeful;otap:swap_fastreader;otap:swap_inventive,
+        GrantedRecipes= ,
+    }
     character_profession_definition otap:seamstress{
         CharacterProfession = otap:seamstress,
         UIName = Seamstress,
