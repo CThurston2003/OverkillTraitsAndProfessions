@@ -1,4 +1,13 @@
 module OTAP {
+    character_profession_definition otap:seamstress{
+        CharacterProfession = otap:seamstress,
+        UIName = Seamstress,
+        Cost = 4,
+        UIDescription = Worked as a seamstress and grants a bunch of tailoring recipes,
+        XPBoosts = Tailoring=2,
+        GrantedTraits = otap:swap_dextrous,
+        GrantedRecipes = SewShirt;SewClothSatchel;SewDressKnees;SewDressLong;SewShirtSleeveless;SewSkirtKnees;SewSkirtLong;WeaveTwineShoes;MakeBodyMagazineArmor;SewCrudeTarpBackpack;KnitBeany;KnitDoily;KnitLegwarmers;KnitScarf;KnitSocks;KnitWoolyHat;SewHideHat;SewBelt;SewLeatherToolRoll;SewLeatherVambrace;SewSandals;SewLeatherGaiter,
+    }
     character_profession_definition otap:software_developer{
         CharacterProfession = otap:software_developer,
         UIName = Software Developer,
