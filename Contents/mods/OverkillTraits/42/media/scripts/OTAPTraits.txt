@@ -102,4 +102,13 @@ module OTAP {
         IsProfessionTrait       = true,
         MutuallyExclusiveTraits = base:inventive,
     }
+
+    character_trait_definition otap:swap_wakeful{
+        CharacterTrait          = otap:swap_wakeful,
+        UIName                  = UI_trait_LessSleep,
+        UIDescription           = UI_trait_LessSleepDesc,
+        Cost                    = 0,
+        IsProfessionTrait       = true,
+        MutuallyExclusiveTraits = base:needslesssleep,base:needsmoresleep
+    }
 }

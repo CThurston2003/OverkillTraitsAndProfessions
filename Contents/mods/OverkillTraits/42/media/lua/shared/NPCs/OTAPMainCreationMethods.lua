@@ -141,5 +141,10 @@ OTAPBaseGameCharacterDetails.swapProfessionTraits = function()
         player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_Inventive)
         player:getCharacterTraits():add(CharacterTrait.INVENTIVE)
     end
+
+    if player:hasTrait(OTAP.CharacterTrait.Swap_Wakeful) then
+        player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_Wakeful)
+        player:getCharacterTraits():add(CharacterTrait.NEEDS_LESS_SLEEP)
+    end
 end
 Events.OnNewGame.Add(OTAPBaseGameCharacterDetails.swapProfessionTraits)
