@@ -8,6 +8,7 @@ OTAP.CharacterTrait = {
     Nyctophilia = CharacterTrait.register("otap:nyctophilia"),
     Swap_Dextrous = CharacterTrait.register("otap:swap_dextrous"),
     Swap_Inventive = CharacterTrait.register("otap:swap_inventive"),
+    Swap_Wakeful = CharacterTrait.register("otap:swap_wakeful"),
 }
 
 -- Character Professions
