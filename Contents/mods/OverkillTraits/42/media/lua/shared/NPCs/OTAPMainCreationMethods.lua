@@ -136,5 +136,10 @@ OTAPBaseGameCharacterDetails.swapProfessionTraits = function()
         player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_Dextrous)
         player:getCharacterTraits():add(CharacterTrait.DEXTROUS)
     end
+
+    if player:hasTrait(OTAP.CharacterTrait.Swap_Inventive) then
+        player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_Inventive)
+        player:getCharacterTraits():add(CharacterTrait.INVENTIVE)
+    end
 end
 Events.OnNewGame.Add(OTAPBaseGameCharacterDetails.swapProfessionTraits)

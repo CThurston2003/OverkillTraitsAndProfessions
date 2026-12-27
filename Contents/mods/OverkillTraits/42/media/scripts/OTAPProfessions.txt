@@ -14,7 +14,7 @@ module OTAP {
         Cost = 3,
         UIDescription = Lived life as a Software Developer,
         XPBoosts = Electricity=2,
-        GrantedTraits = otap:swap_dextrous;base:inventive,
+        GrantedTraits = otap:swap_dextrous;otap:swap_inventive,
         GrantedRecipes= ,
     }
 }

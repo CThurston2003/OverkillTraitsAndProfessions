@@ -93,4 +93,13 @@ module OTAP {
         IsProfessionTrait       = true,
         MutuallyExclusiveTraits = base:dextrous,
     }
+
+    character_trait_definition otap:swap_inventive{
+        CharacterTrait          = otap:swap_inventive,
+        UIName                  = UI_trait_Inventive,
+        UIDescription           = UI_trait_InventiveDesc,
+        Cost                    = 0,
+        IsProfessionTrait       = true,
+        MutuallyExclusiveTraits = base:inventive,
+    }
 }
