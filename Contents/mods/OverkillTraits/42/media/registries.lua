@@ -6,6 +6,7 @@ OTAP.CharacterTrait = {
     Astraphobia = CharacterTrait.register("otap:astraphobia"),
     God = CharacterTrait.register("otap:god"),
     Nyctophilia = CharacterTrait.register("otap:nyctophilia"),
+    Swap_Dextrous = CharacterTrait.register("otap:swap_dextrous"),
 }
 
 -- Character Professions

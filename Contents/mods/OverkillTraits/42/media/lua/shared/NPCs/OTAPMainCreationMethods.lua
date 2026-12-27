@@ -127,3 +127,14 @@ OTAPBaseGameCharacterDetails.Nyctophilia = function()
     end
 end
 Events.EveryOneMinute.Add(OTAPBaseGameCharacterDetails.Nyctophilia)
+
+----- This is where swapping out the placeholder locked profession traits happens -----
+OTAPBaseGameCharacterDetails.swapProfessionTraits = function()
+    local player = getPlayer()
+
+    if player:hasTrait(OTAP.CharacterTrait.Swap_Dextrous) then
+        player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_Dextrous)
+        player:getCharacterTraits():add(CharacterTrait.DEXTROUS)
+    end
+end
+Events.OnNewGame.Add(OTAPBaseGameCharacterDetails.swapProfessionTraits)
