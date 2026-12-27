@@ -26,4 +26,13 @@ module OTAP {
         GrantedTraits = otap:swap_dextrous;otap:swap_inventive,
         GrantedRecipes= ,
     }
+    character_profession_definition otap:wrestler{
+        CharacterProfession = otap:wrestler,
+        UIName = Wrestler,
+        Cost = 2,
+        UIDescription = Lived life as a well known show time wrestler,
+        XPBoosts = Strength=2;Fitness=1;Nimble=2,
+        GrantedTraits = ,
+        GrantedRecipes = ,
+    }
 }
