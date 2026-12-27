@@ -94,6 +94,15 @@ module OTAP {
         MutuallyExclusiveTraits = base:dextrous,
     }
 
+    character_trait_definition otap:swap_fastreader{
+        CharacterTrait          = otap:swap_fastreader,
+        UIName                  = UI_trait_FastReader,
+        UIDescription           = UI_trait_FastReaderDesc,
+        Cost                    = 0,
+        IsProfessionTrait       = true,
+        MutuallyExclusiveTraits = base:fastreader,
+    }
+
     character_trait_definition otap:swap_inventive{
         CharacterTrait          = otap:swap_inventive,
         UIName                  = UI_trait_Inventive,
