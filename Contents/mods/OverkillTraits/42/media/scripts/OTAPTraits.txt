@@ -1,17 +1,4 @@
 module OTAP {
-    character_trait_definition otap:nyctophobia{
-        CharacterTrait          = otap:nyctophobia,
-        UIName                  = Nyctophobia,
-        Cost                    = -5,
-        UIDescription           = Gets panicked in dark spaces,
-        IsProfessionTrait       = false,
-        DisabledInMultiplayer   = false,
-        GrantedRecipes          = ,
-        GrantedTraits           = ,
-        XPBoosts                = ,
-        MutuallyExclusiveTraits = ,
-    }
-    
     character_trait_definition otap:astraphobia{
         CharacterTrait          = otap:astraphobia,
         UIName                  = Astraphobia,
@@ -24,18 +11,7 @@ module OTAP {
         XPBoosts                = ,
         MutuallyExclusiveTraits = ,
     }
-    character_trait_definition otap:nyctophilia{
-        CharacterTrait          = otap:nyctophilia,
-        UIName                  = Nyctophilia,
-        Cost                    = 9,
-        UIDescription           = Calms down and enjoys the darkness,
-        IsProfessionTrait       = false,
-        DisabledInMultiplayer   = false,
-        GrantedRecipes          = ,
-        GrantedTraits           = ,
-        XPBoosts                = ,
-        MutuallyExclusiveTraits = otap:nyctophobia,
-    }
+
     character_trait_definition otap:god{
         CharacterTrait          = otap:god,
         UIName                  = God,
@@ -80,6 +56,32 @@ module OTAP {
                                   PlantScavenging=10;
                                   Tracking=10;
                                   Trapping=10;
+        MutuallyExclusiveTraits = ,
+    }
+
+    character_trait_definition otap:nyctophilia{
+        CharacterTrait          = otap:nyctophilia,
+        UIName                  = Nyctophilia,
+        Cost                    = 9,
+        UIDescription           = Calms down and enjoys the darkness,
+        IsProfessionTrait       = false,
+        DisabledInMultiplayer   = false,
+        GrantedRecipes          = ,
+        GrantedTraits           = ,
+        XPBoosts                = ,
+        MutuallyExclusiveTraits = otap:nyctophobia,
+    }
+
+    character_trait_definition otap:nyctophobia{
+        CharacterTrait          = otap:nyctophobia,
+        UIName                  = Nyctophobia,
+        Cost                    = -5,
+        UIDescription           = Gets panicked in dark spaces,
+        IsProfessionTrait       = false,
+        DisabledInMultiplayer   = false,
+        GrantedRecipes          = ,
+        GrantedTraits           = ,
+        XPBoosts                = ,
         MutuallyExclusiveTraits = ,
     }
 }
