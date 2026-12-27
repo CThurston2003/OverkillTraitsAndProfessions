@@ -84,4 +84,13 @@ module OTAP {
         XPBoosts                = ,
         MutuallyExclusiveTraits = ,
     }
+
+    character_trait_definition otap:swap_dextrous{
+        CharacterTrait          = otap:swap_dextrous,
+        UIName                  = UI_trait_Dexterous,
+        UIDescription           = UI_trait_DexterousDesc,
+        Cost                    = 0,
+        IsProfessionTrait       = true,
+        MutuallyExclusiveTraits = base:dextrous,
+    }
 }
