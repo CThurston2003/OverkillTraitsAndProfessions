@@ -20,6 +20,7 @@ OTAP.CharacterTrait = {
 OTAP.CharacterProfession = {
     Baker = CharacterProfession.register("otap:baker"),
     CollegeStudent = CharacterProfession.register("otap:college_student"),
+    GymTeacher = CharacterProfession.register("otap:gym_teacher"),
     SoftwareDeveloper = CharacterProfession.register("otap:software_developer"),
     SoftwareEngineer = CharacterProfession.register("otap:software_engineer"),
     SeamStress = CharacterProfession.register("otap:seamstress"),
