@@ -103,6 +103,15 @@ module OTAP {
         MutuallyExclusiveTraits = base:artisan,
     }
 
+    character_trait_definition otap:swap_crafty{
+        CharacterTrait          = otap:swap_crafty,
+        UIName                  = UI_trait_Crafty,
+        UIDescription           = UI_trait_CraftyDesc,
+        Cost                    = 0,
+        IsProfessionTrait       = true,
+        MutuallyExclusiveTraits = base:crafty,
+    }
+
     character_trait_definition otap:swap_dextrous{
         CharacterTrait          = otap:swap_dextrous,
         UIName                  = UI_trait_Dexterous,
