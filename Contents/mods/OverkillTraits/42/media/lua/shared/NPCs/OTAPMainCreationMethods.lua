@@ -142,6 +142,11 @@ OTAPBaseGameCharacterDetails.swapProfessionTraits = function()
         player:getCharacterTraits():add(CharacterTrait.DEXTROUS)
     end
 
+    if player:hasTrait(OTAP.CharacterTrait.Swap_FastMetabolism) then
+        player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_FastMetabolism)
+        player:getCharacterTraits():add(CharacterTrait.WEIGHTLOSS)
+    end
+
     if player:hasTrait(OTAP.CharacterTrait.Swap_Inventive) then
         player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_Inventive)
         player:getCharacterTraits():add(CharacterTrait.INVENTIVE)
