@@ -37,7 +37,14 @@ That said, I am always open to suggestions regarding new traits and professions
 
 
 ## Currently Implemented Professions
-- None yet :)
+- Software Developer: Gives some basic electrical knowledge
+- Software Engineer: Gives a bit more electrical knowledge with a boost with Inventive
+- Seamstress: Give a little bit of Tailoring experience instead of having to commit a lot to it
+- Wrestler: Gives some basic Fitness, Strength, and Nimble boosts
+- College Student: Gives a few perks as a small bonus, to give an almost slightly better/different starting point (instead of Custom)
+- Baker: Give some recipes and cooking experience more focused on baking
+- Gym Teacher: Good all-rounder for some physical boosts (And spear, like doing Javelin in gym)
+- Art Teacher: Gives some good basic crafting boosts
 
 
 ## Tools being used
