@@ -8,6 +8,7 @@ OTAP.CharacterTrait = {
     Nyctophilia = CharacterTrait.register("otap:nyctophilia"),
     Swap_AdrenalineJunkie = CharacterTrait.register("otap:swap_adrenaline_junkie"),
     Swap_Dextrous = CharacterTrait.register("otap:swap_dextrous"),
+    Swap_FastMetabolism = CharacterTrait.register("otap:swap_fast_metabolism"),
     Swap_Inventive = CharacterTrait.register("otap:swap_inventive"),
     Swap_Nutritionist = CharacterTrait.register("otap:swap_nutritionist"),
     Swap_Wakeful = CharacterTrait.register("otap:swap_wakeful"),

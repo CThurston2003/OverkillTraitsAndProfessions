@@ -103,6 +103,15 @@ module OTAP {
         MutuallyExclusiveTraits = base:dextrous,
     }
 
+    character_trait_definition otap:swap_fast_metabolism{
+        CharacterTrait          = otap:swap_fast_metabolism,
+        UIName                  = UI_trait_weightloss,
+        UIDescription           = Permanent tendency to lose weight,
+        Cost                    = 0,
+        IsProfessionTrait       = true,
+        MutuallyExclusiveTraits = base:weightloss,
+    }
+
     character_trait_definition otap:swap_fastreader{
         CharacterTrait          = otap:swap_fastreader,
         UIName                  = UI_trait_FastReader,
