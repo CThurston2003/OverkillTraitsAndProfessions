@@ -17,6 +17,15 @@ module OTAP {
         GrantedTraits = otap:swap_wakeful;otap:swap_fastreader;otap:swap_inventive,
         GrantedRecipes= ,
     }
+    character_profession_definition otap:gym_teacher{
+        CharacterProfession = otap:gym_teacher,
+        UIName = Gym Teacher,
+        Cost = -8,
+        UIDescription = You were working as a Gym Teacher at the local school when the infection hit,
+        XPBoosts = Strength=1;Fitness=2;Nimble=1;Spear=1,
+        GrantedTraits = otap:swap_nutritionist;otap:swap_adrenaline_junkie;otap:swap_fast_metabolism,
+        GrantedRecipes= ,
+    }
     character_profession_definition otap:seamstress{
         CharacterProfession = otap:seamstress,
         UIName = Seamstress,
