@@ -142,6 +142,11 @@ OTAPBaseGameCharacterDetails.swapProfessionTraits = function()
         player:getCharacterTraits():add(CharacterTrait.INVENTIVE)
     end
 
+    if player:hasTrait(OTAP.CharacterTrait.Swap_Nutritionist) then
+        player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_Nutritionist)
+        player:getCharacterTraits():add(CharacterTrait.NUTRITIONIST)
+    end
+
     if player:hasTrait(OTAP.CharacterTrait.Swap_Wakeful) then
         player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_Wakeful)
         player:getCharacterTraits():add(CharacterTrait.NEEDS_LESS_SLEEP)
