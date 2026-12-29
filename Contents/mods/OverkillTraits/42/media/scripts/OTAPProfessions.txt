@@ -14,7 +14,7 @@ module OTAP {
         Cost = 3,
         UIDescription = You were working on getting your degree when the apocalypse hit,
         XPBoosts = ,
-        GrantedTraits = otap:swap_wakeful;otap:swap_fastreader;otap:swap_inventive,
+        GrantedTraits = otap:swap_wakeful;otap:swap_fast_reader;otap:swap_inventive,
         GrantedRecipes= ,
     }
     character_profession_definition otap:gym_teacher{

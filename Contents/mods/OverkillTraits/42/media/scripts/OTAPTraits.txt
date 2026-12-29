@@ -112,8 +112,8 @@ module OTAP {
         MutuallyExclusiveTraits = base:weightloss,
     }
 
-    character_trait_definition otap:swap_fastreader{
-        CharacterTrait          = otap:swap_fastreader,
+    character_trait_definition otap:swap_fast_reader{
+        CharacterTrait          = otap:swap_fast_reader,
         UIName                  = UI_trait_FastReader,
         UIDescription           = UI_trait_FastReaderDesc,
         Cost                    = 0,
