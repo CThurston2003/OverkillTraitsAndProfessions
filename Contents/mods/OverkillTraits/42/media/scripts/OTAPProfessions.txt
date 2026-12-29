@@ -1,4 +1,13 @@
 module OTAP {
+    character_profession_definition otap:baker{
+        CharacterProfession = otap:baker,
+        UIName = Baker,
+        Cost = 4,
+        UIDescription = Worked as a Baker before the apocalypse - start with some extra baking recipes,
+        XPBoosts = Cooking=2;Maintenance=1,
+        GrantedTraits = ,
+        GrantedRecipes= MakeCakeBatter;MakePieDough;MakeBreadDough;MakeBaguetteDoughMakeBiscuits;MakeChocolateCookieDough;MakeChocolateChipCookieDough;MakeOatmealCookieDough;MakeSugarCookieDough;MakeShortbreadCookieDough;PrepareMuffins,
+    }
     character_profession_definition otap:college_student{
         CharacterProfession = otap:college_student,
         UIName = College Student,
