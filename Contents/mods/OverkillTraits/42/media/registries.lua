@@ -9,10 +9,10 @@ OTAP.CharacterTrait = {
     Swap_AdrenalineJunkie = CharacterTrait.register("otap:swap_adrenaline_junkie"),
     Swap_Dextrous = CharacterTrait.register("otap:swap_dextrous"),
     Swap_FastMetabolism = CharacterTrait.register("otap:swap_fast_metabolism"),
+    Swap_FastReader = CharacterTrait.register("otap:swap_fast_reader"),
     Swap_Inventive = CharacterTrait.register("otap:swap_inventive"),
     Swap_Nutritionist = CharacterTrait.register("otap:swap_nutritionist"),
     Swap_Wakeful = CharacterTrait.register("otap:swap_wakeful"),
-    Swap_FastReader = CharacterTrait.register("otap:swap_fastreader"),
 }
 
 -- Character Professions
@@ -21,8 +21,8 @@ OTAP.CharacterProfession = {
     Baker = CharacterProfession.register("otap:baker"),
     CollegeStudent = CharacterProfession.register("otap:college_student"),
     GymTeacher = CharacterProfession.register("otap:gym_teacher"),
+    SeamStress = CharacterProfession.register("otap:seamstress"),
     SoftwareDeveloper = CharacterProfession.register("otap:software_developer"),
     SoftwareEngineer = CharacterProfession.register("otap:software_engineer"),
-    SeamStress = CharacterProfession.register("otap:seamstress"),
     Wrestler = CharacterProfession.register("otap:wrestler"),
 }

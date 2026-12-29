@@ -147,6 +147,11 @@ OTAPBaseGameCharacterDetails.swapProfessionTraits = function()
         player:getCharacterTraits():add(CharacterTrait.WEIGHTLOSS)
     end
 
+    if player:hasTrait(OTAP.CharacterTrait.Swap_FastReader) then
+        player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_FastReader)
+        player:getCharacterTraits():add(CharacterTrait.FAST_READER)
+    end
+
     if player:hasTrait(OTAP.CharacterTrait.Swap_Inventive) then
         player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_Inventive)
         player:getCharacterTraits():add(CharacterTrait.INVENTIVE)
@@ -160,11 +165,6 @@ OTAPBaseGameCharacterDetails.swapProfessionTraits = function()
     if player:hasTrait(OTAP.CharacterTrait.Swap_Wakeful) then
         player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_Wakeful)
         player:getCharacterTraits():add(CharacterTrait.NEEDS_LESS_SLEEP)
-    end
-
-    if player:hasTrait(OTAP.CharacterTrait.Swap_FastReader) then
-        player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_FastReader)
-        player:getCharacterTraits():add(CharacterTrait.FAST_READER)
     end
 end
 Events.OnNewGame.Add(OTAPBaseGameCharacterDetails.swapProfessionTraits)
