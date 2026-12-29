@@ -1,4 +1,13 @@
 module OTAP {
+    character_profession_definition otap:art_teacher{
+        CharacterProfession = otap:art_teacher,
+        UIName = Art Teacher,
+        Cost = 4,
+        UIDescription = You were working as an Art Teacher at the local school when the apocalypse hit - grants some extra recipes,
+        XPBoosts = Pottery=2;Glassmaking=2;Carving=2,
+        GrantedTraits = otap:swap_artisan;otap:swap_crafty,
+        GrantedRecipes= SharpenLongBone;SharpenJawBone;MakeBoneAwl;MakeLargeBoneBead;MakeLargeBoneBeads;CarveFleshingTool;CarveWoodenFork;MakeScarecrow;MakeFishingRod;FixFishingRod;MakeGlassBottle;MakeDrinkingGlass;MakeGlassPanel,
+    }
     character_profession_definition otap:baker{
         CharacterProfession = otap:baker,
         UIName = Baker,
