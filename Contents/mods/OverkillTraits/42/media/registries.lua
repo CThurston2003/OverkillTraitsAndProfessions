@@ -7,6 +7,7 @@ OTAP.CharacterTrait = {
     God = CharacterTrait.register("otap:god"),
     Nyctophilia = CharacterTrait.register("otap:nyctophilia"),
     Swap_AdrenalineJunkie = CharacterTrait.register("otap:swap_adrenaline_junkie"),
+    Swap_Artisan = CharacterTrait.register("otap:swap_artisan"),
     Swap_Dextrous = CharacterTrait.register("otap:swap_dextrous"),
     Swap_FastMetabolism = CharacterTrait.register("otap:swap_fast_metabolism"),
     Swap_FastReader = CharacterTrait.register("otap:swap_fast_reader"),
