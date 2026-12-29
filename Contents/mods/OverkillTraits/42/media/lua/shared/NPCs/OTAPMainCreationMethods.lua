@@ -137,6 +137,11 @@ OTAPBaseGameCharacterDetails.swapProfessionTraits = function()
         player:getCharacterTraits():add(CharacterTrait.ADRENALINEJUNKIE)
     end
 
+    if player:hasTrait(OTAP.CharacterTrait.Swap_Artisan) then
+        player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_Artisan)
+        player:getCharacterTraits():add(CharacterTrait.ARTISAN)
+    end
+
     if player:hasTrait(OTAP.CharacterTrait.Swap_Dextrous) then
         player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_Dextrous)
         player:getCharacterTraits():add(CharacterTrait.DEXTROUS)

@@ -94,6 +94,15 @@ module OTAP {
         MutuallyExclusiveTraits = base:adrenalinejunkie,
     }
 
+    character_trait_definition otap:swap_artisan{
+        CharacterTrait          = otap:swap_artisan,
+        UIName                  = UI_trait_Artisan,
+        UIDescription           = UI_trait_ArtisanDesc,
+        Cost                    = 0,
+        IsProfessionTrait       = true,
+        MutuallyExclusiveTraits = base:artisan,
+    }
+
     character_trait_definition otap:swap_dextrous{
         CharacterTrait          = otap:swap_dextrous,
         UIName                  = UI_trait_Dexterous,
