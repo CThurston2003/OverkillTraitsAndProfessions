@@ -6,6 +6,29 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## Unreleased
 
+## [v0.2.0](https://github.com/CThurston2003/OverkillTraitsAndProfessions/releases/tag/v0.2.0) - 2026-12-29
+
+- [`53a53da`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/53a53dabc25231e55845a1697d6895d38a0ef9f3) chore: update `README` for the new professions
+- [`91a612e`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/91a612eddd2362c190566c7430767584d3146987) feat: add logic and implementation for `Art Teacher` profession
+- [`4f04251`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/4f04251a65ff9eeac0b04e05ed2ec11eff38034f) fix: add `swap_crafty` swap trait
+- [`2bb0dcc`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/2bb0dcc0afba016222aca8b2dbe24d179ffb00fc) fix: add `swap_artisan` swap trait
+- [`27a57cd`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/27a57cd9997a409c0c9c8903050fcad50abc7b7c) fix: fix `swap_fast_reader` to better align with style conventions
+- [`3a5f399`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/3a5f399308d0a9bde979822b2e94fbd7cf49fd91) feat: add logic and implementation for `Gym Teacher` profession
+- [`c0371b8`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/c0371b8e75eeed3786db46b7fa9bfbff0646c0bb) fix: add `swap_fast_metabolism` swap trait
+- [`31010de`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/31010def63a25292f1f9a510f7fbd878e5501588) fix: add `swap_adrenaline_junkie` swap trait
+- [`9ada0e2`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/9ada0e2d5b55443e08ab3e0517b2a22afd6f8423) fix: add `swap_nutritionist` swap trait
+- [`d8496ed`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/d8496edf5b69c0c714b0d634da81c83b6ad2820d) feat: add logic and implementation for `Baker` profession
+- [`f392200`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/f3922001c4718ba09dc67c55ed3f822d9e84a5d8) feat: add logic and implementation for `College Student` Profession
+- [`1de7a37`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/1de7a3712498c1461bfcf2c68525b3bfd4569066) fix: add `swap_fastreader` swap trait
+- [`f0b1a5a`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/f0b1a5a1a6936d06c4a5fc27fb72383ae7a23256) fix: add `swap_wakeful` swap trait
+- [`9440f49`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/9440f49ab86387a139c1c2101b9c7563da1d6a48) feat: add logic and implementation for `Wrestler` profession
+- [`58424c2`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/58424c2ab3201ee747343f0126cf123b6d035cc5) feat: add logic and implementation for `Seamstress` profession
+- [`91d6313`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/91d6313a78afaf22cf65ca4fc7481e38566c949f) fix: add `swap_inventive` swap trait
+- [`65b3e41`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/65b3e41e86ebb94f2ba69b2f62731acc6b7008bd) fix: add `swap_dextrous` swap trait
+- [`8311cd0`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/8311cd0bafbc98ee4541a90b97ff24ad42538b5a) style: Re-order traits in alphabetical order
+- [`aab594c`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/aab594c877bd70b6f73f0391a76a619f327d19d4) feat: add logic and implementation for `Software Engineer` profession
+- [`23e1922`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/23e1922d98f05567137a8fb9241e620b6f6f4bfd) feat: add logic and implementation for `Software Developer`
+
 ## [v0.1.3](https://github.com/CThurston2003/OverkillTraitsAndProfessions/releases/tag/v0.1.3) - 2026-11-15
 
 - [`9045a8b`](https://github.com/CThurston2003/OverkillTraitsAndProfessions/commit/9045a8b907caf0d2a3681d0f14618123a6e9d6d9) chore: update `README` to better represent the repository
