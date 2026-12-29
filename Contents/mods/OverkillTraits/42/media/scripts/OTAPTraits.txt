@@ -85,6 +85,15 @@ module OTAP {
         MutuallyExclusiveTraits = ,
     }
 
+    character_trait_definition otap:swap_adrenaline_junkie{
+        CharacterTrait          = otap:swap_adrenaline_junkie,
+        UIName                  = UI_trait_AdrenalineJunkie,
+        UIDescription           = UI_trait_AdrenalineJunkieDesc,
+        Cost                    = 0,
+        IsProfessionTrait       = true,
+        MutuallyExclusiveTraits = base:adrenalinejunkie,
+    }
+
     character_trait_definition otap:swap_dextrous{
         CharacterTrait          = otap:swap_dextrous,
         UIName                  = UI_trait_Dexterous,

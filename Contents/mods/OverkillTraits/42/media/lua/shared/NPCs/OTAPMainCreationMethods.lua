@@ -132,6 +132,11 @@ Events.EveryOneMinute.Add(OTAPBaseGameCharacterDetails.Nyctophilia)
 OTAPBaseGameCharacterDetails.swapProfessionTraits = function()
     local player = getPlayer()
 
+    if player:hasTrait(OTAP.CharacterTrait.Swap_AdrenalineJunkie) then
+        player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_AdrenalineJunkie)
+        player:getCharacterTraits():add(CharacterTrait.ADRENALINEJUNKIE)
+    end
+
     if player:hasTrait(OTAP.CharacterTrait.Swap_Dextrous) then
         player:getCharacterTraits():remove(OTAP.CharacterTrait.Swap_Dextrous)
         player:getCharacterTraits():add(CharacterTrait.DEXTROUS)
