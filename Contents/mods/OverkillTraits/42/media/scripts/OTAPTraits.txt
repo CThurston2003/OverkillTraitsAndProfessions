@@ -112,6 +112,15 @@ module OTAP {
         MutuallyExclusiveTraits = base:inventive,
     }
 
+    character_trait_definition otap:swap_nutritionist{
+        CharacterTrait          = otap:swap_nutritionist,
+        UIName                  = UI_trait_nutritionist,
+        UIDescription           = UI_trait_nutritionistdesc,
+        Cost                    = 0,
+        IsProfessionTrait       = true,
+        MutuallyExclusiveTraits = base:nutritionist,
+    }
+
     character_trait_definition otap:swap_wakeful{
         CharacterTrait          = otap:swap_wakeful,
         UIName                  = UI_trait_LessSleep,
